@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/images-removebg-preview.png" type="image/x-icon">
+    <title>Supernatural</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand titulo" href="#top" id="titulo">Supernatural</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#sinopse" id="textoMenu">Sinopse</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#elenco" id="textoMenu2">Elenco</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#curiosidades" id="textoMenu3">Curiosidades</a>
+        </li>
+      </ul>
+      <button class="btn btn-dark rounded-pill fw-bold ms-3" onclick="MudarTema()">Alterar Modo Claro/Escuro</button>
+    </div>
+  </div>
+</nav>
+
+    <sectio>
+        <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/carrossel-1.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carrossel-1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carrossel-3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </section>
+
+    <section>
+        <div class="sinopse m-auto text-center m-0" id="sinopse">
+
+            <h1 class="pt-5">Sinopse</h1><button type="button" class="btn btn-secondary mt-5" onclick="AdicionarSinopse()">Exibir conteúdo</button>
+            <button type="button" class="btn btn-secondary mt-5" onclick="EsconderSinopse()">Esconder conteúdo</button>
+
+            <div class="w-75 py-1 mt-5 m-auto" id="sinopse">              
+                <p class="sinopse2" id="textoSinopse">Supernatural é uma série que acompanha os irmãos Sam e Dean Winchester, dois caçadores de criaturas sobrenaturais que percorrem os Estados Unidos em um Chevrolet Impala preto investigando casos paranormais e enfrentando seres como fantasmas, demônios, vampiros, lobisomens, bruxas e anjos caídos. Após a misteriosa morte da mãe deles, ainda na infância, o pai dos irmãos dedica a vida a caçar forças malignas e treina os filhos para seguirem o mesmo caminho. Anos depois, Sam tenta abandonar essa vida para viver normalmente, mas retorna à estrada quando Dean aparece pedindo ajuda para encontrar o pai desaparecido. A partir daí, os dois embarcam em uma jornada marcada por perdas, segredos familiares e batalhas cada vez mais perigosas, descobrindo que possuem um papel central em uma guerra entre Céu, Inferno e forças antigas capazes de destruir o mundo. Ao longo de 15 temporadas, a série mistura terror, suspense, ação, drama e humor, desenvolvendo profundamente a relação entre os irmãos e mostrando como amizade, lealdade e sacrifício se tornam essenciais diante de ameaças apocalípticas. Além dos monstros e batalhas épicas, a trama também explora temas emocionais como culpa, livre-arbítrio, redenção e o peso das escolhas, tornando a história muito mais do que apenas uma caça a criaturas sobrenaturais.</p>              
+            </div>
+    </section>
+
+    <section class="elenco m-auto text-center m-0" id="elenco">
+        <h1 class="pt-3" id="elenco">Elenco</h1>
+        <div class="row g-1 p-5 m-auto w-75">
+            <div class="col">
+                <img src="img/elenco-dean.png"  class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Dean Winchester
+                  <span class="fw-normal">Jensen Ackles</span>
+                </p>                
+            </div>
+            <div class="col">
+                <img src="img/elenco-jon.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  John Winchester
+                  <span class="fw-normal">Jeffrey Dean</span>
+                </p>
+                 
+            </div>
+            <div class="col">
+                <img src="img/elenco-sam.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Sam Winchester
+                  <span class="fw-normal">Jared Padalecki</span>
+                </p>
+            </div>
+            <div class="col">
+                <img src="img/elenco-castiel.png" class="img" alt="">
+              <p class="personagens bg-dark text-white text-center">
+                  Castiel
+                  <span class="fw-normal">Misha Collins</span>
+                </p>
+            </div>
+        </div>
+        <div class="row g-1 p-5 m-auto w-75">
+            <div class="col">
+                <img src="img/elenco-bobby.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Bobby Singer
+                  <span class="fw-normal">Jim Beaver</span>
+                </p>
+            </div>
+            <div class="col">
+                <img src="img/elenco-mark.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Crowley
+                  <span class="fw-normal">Mark Sheppard</span>
+                </p>
+            </div>
+            <div class="col">
+                <img src="img/elenco-ruth.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Rowena
+                  <span class="fw-normal">Ruth Connell</span>
+                </p>
+            </div>
+            <div class="col">
+                <img src="img/elenco-jack.png" class="img" alt="">
+                <p class="personagens bg-dark text-white text-center">
+                  Jack Cline
+                  <span class="fw-normal">Alexander Calvert</span>
+                </p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="curiosidades m-auto text-center m-0" id="curiosidades">
+      <h1 class="pt-3">Curiosidades</h1>
+      <div class="curiosidades-1 w-50 m-auto text-center mt-5">
+        <img src="" alt="" id="imagemGrande">
+      </div>
+      <p class="w-50 m-auto texto-curiosidades" id="textoCuriosidades">
+      </p>
+      <div class="row m-auto g-5 d-flex justify-content-center">
+        <div class="col-auto">
+          <img src="img/curiosidades-carro.jpg" class="imagem" alt="">
+          <h4 onclick="MudarFotoImpala()">O Impala</h4>
+        </div>
+        <div class="col-auto">
+          <img src="img/curiosidades-final.jpg" class="imagem" alt="">
+          <h4 onclick="MudarFotoFinal()">Final</h4>
+        </div>
+        <div class="col-auto">
+          <img src="img/criador-trabalho.png" class="imagem" alt="">
+          <h4 onclick="MudarFotoCriador()">Criador</h4>
+        </div>
+        <div class="col-auto">
+          <img src="img/temporadas-trabalho.png" class="imagem" alt="">
+          <h4 onclick="MudarFotoLongevidade()">Longevidade</h4>
+        </div>
+      </div>
+    </section>
+</body>
+
+<footer>
+<div class="card">
+  <div class="card-header text-white">
+    Quote
+  </div>
+  <div class="card-body">
+    <figure>
+      <blockquote class="blockquote ">
+        <p class="text-white">"Salvar pessoas, caçar coisas, o negócio da família."</p>
+      </blockquote>
+      <figcaption class="blockquote-footer text-white">
+        Dean Winchester.
+      </figcaption>
+    </figure>
+    <a href="https://www.primevideo.com/detail/0OR0TM214J85GYSJTKOXEKE12M/ref=atv_hm_hom_c_cjm7wb_2_1?jic=8%7CEgNhbGw%3D"><button  class="btn btn-light rounded-pill fw-bold ms-3">Clique aqui para assistir </button></a>
+  </div>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</html>
